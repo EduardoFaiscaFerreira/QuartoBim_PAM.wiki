@@ -1,5 +1,3 @@
-### **TELA DE INICIO**
-***
 ![Captura de tela 2024-10-30 234552](https://github.com/user-attachments/assets/9f53d918-bb42-404d-bbc3-d769e522cc0b)
 
 ***
